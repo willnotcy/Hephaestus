@@ -34,7 +34,7 @@ spec:
               mountPath: /config      
       containers:
       - name: zurg
-        image: ghcr.io/debridmediamanager/zurg-testing@sha256:88838fef470a44f7093d0793ef5e967fec7716c228865324ffe31dfe0112801f
+        image: ghcr.io/debridmediamanager/zurg-testing@sha256:371ce5509884dc7da3bfc7f5e18f58a3bb6efdbd4e9766cc72ce8d927e6343ca
         volumeMounts:
         - name: merged-config
           subPath: config.yml
