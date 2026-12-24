@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: huginn
-          image: ghcr.io/huginn/huginn@sha256:c111d733fb2544bf006d8bf70a68a5113ab0ce55f824dd8ca6095d4e2c2a68fc
+          image: ghcr.io/huginn/huginn@sha256:c82c5b82bd00ec4a117bf690df04760d4ebf2b64ebe64a16408b9dcb91ccfa3d
           ports:
             - containerPort: 3000
               name: http
